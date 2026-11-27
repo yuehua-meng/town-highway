@@ -1,14 +1,16 @@
 # 城镇高速公路 · Town Highway
 
-**[▶ 浏览器直接开赛](https://yuehua-meng.github.io/town-highway/)**　·　[看冠军第一视角](https://yuehua-meng.github.io/town-highway/replay.html)　·　[下载离线游戏](https://github.com/yuehua-meng/town-highway/releases/download/v1.1.0/town-highway.html)
+**[▶ 浏览器直接开赛](https://yuehua-meng.github.io/town-highway/)**　·　[下载离线游戏](https://github.com/yuehua-meng/town-highway/releases/download/v1.1.0/town-highway.html)
+
+<video controls playsinline preload="none" width="800" poster="https://yuehua-meng.github.io/town-highway/media/grid.jpg" src="https://yuehua-meng.github.io/town-highway/media/item-race.mp4"></video>
+
+[![播放六车道具赛冠军第一视角，完整有声录像 1 分 03 秒](media/race-preview.webp)](https://yuehua-meng.github.io/town-highway/media/item-race.mp4)
 
 [![Sprint07 赛车与车手的高清实机近照，点击进入赛道](模型/Sprint07-前视实机.jpg)](https://yuehua-meng.github.io/town-highway/)
 
 从钟楼发夹弯漂移出弯，穿过高架桥顶，再和五名 AI 抢下一个问号箱。选好难度就能发车；如果想练走线，双圈计时赛会记住你最快的一场，让它成为下一局的幽灵对手。
 
 ## 这场高手局，从第五追到第一
-
-[![六车同场的座舱第一视角，点击播放完整比赛](media/grid.jpg)](https://yuehua-meng.github.io/town-highway/replay.html)
 
 **54.970 秒冲线，最高 275 km/h。** 两圈内拾取 15 件道具，释放 14 次，命中对手 2 次。后视镜里能看到追车，道具栏会显示刚刚抢到了什么。
 
