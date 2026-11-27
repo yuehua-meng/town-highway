@@ -1,46 +1,42 @@
 # 城镇高速公路 · Town Highway
 
-在钟楼发夹弯漂移出弯，抢到道具箱，再从高架桥顶飞过去。和五辆 AI 赛车争第一，或让自己上一次的最佳成绩成为下一场的对手。
+**[▶ 浏览器直接开赛](https://yuehua-meng.github.io/town-highway/)**　·　[看冠军第一视角](https://yuehua-meng.github.io/town-highway/replay.html)　·　[下载离线游戏](https://github.com/yuehua-meng/town-highway/releases/download/v1.1.0/town-highway.html)
 
-**[▶ 在线试玩](https://yuehua-meng.github.io/town-highway/)**　·　[下载离线版 HTML](https://github.com/yuehua-meng/town-highway/releases/download/v1.0.0/town-highway.html)
+[![Sprint07 赛车与车手的高清实机近照，点击进入赛道](模型/Sprint07-前视实机.jpg)](https://yuehua-meng.github.io/town-highway/)
 
-*An offline-ready 3D browser kart racer. Race five AI rivals or chase your personal-best ghost across the city in a two-lap time attack.*
+从钟楼发夹弯漂移出弯，穿过高架桥顶，再和五名 AI 抢下一个问号箱。选好难度就能发车；如果想练走线，双圈计时赛会记住你最快的一场，让它成为下一局的幽灵对手。
 
-## 游戏截图
+## 这场高手局，从第五追到第一
 
-**六车道具赛 · 起跑看台**  
-![六辆卡丁车冲过起跑线，前方是第一排彩色道具箱](六车道具赛-起跑预览.jpg)
+[![六车同场的座舱第一视角，点击播放完整比赛](media/grid.jpg)](https://yuehua-meng.github.io/town-highway/replay.html)
 
-**双圈计时赛 · 高架飞跃**  
-![红色卡丁车在桥顶追逐蓝色幽灵车，左侧显示第三个计时点的差距](高架飞跃-幽灵车预览.jpg)
+**54.970 秒冲线，最高 275 km/h。** 两圈内拾取 15 件道具，释放 14 次，命中对手 2 次。后视镜里能看到追车，道具栏会显示刚刚抢到了什么。
 
-| Sprint07 · 车头与驾驶员 | Sprint07 · 车尾视角 |
+[▶ 播放完整有声录像 · 1 分 03 秒](https://yuehua-meng.github.io/town-highway/replay.html)　·　[下载 4K60 原片（345 MB）](https://github.com/yuehua-meng/town-highway/releases/download/v1.1.0/town-highway-item-race-4k60.mp4)　·　[Gitee 网页版视频文件](https://gitee.com/kongbaiblank/town-highway/blob/main/media/item-race.mp4)
+
+## 选你的比赛
+
+| 模式 | 怎么赢 |
 | --- | --- |
-| ![Sprint07 赛车前视实机图](模型/Sprint07-前视实机.jpg) | ![Sprint07 赛车后视实机图](模型/Sprint07-后视实机.jpg) |
+| **六车道具赛** | 选休闲、标准或高手，对阵五名 AI。撞箱后可存两件道具，用导弹追击前车，留护盾挡住反击，按冲线顺序决胜。 |
+| **双圈计时赛** | 漂移集气，回正后补油小喷。跑完首场就能挑战自己的最佳录像，每圈八个计时点显示领先或落后的秒数。 |
 
-## 选一场比赛
+## 第一个弯怎么跑
 
-| 模式 | 这一局怎么玩 |
-| --- | --- |
-| **六车道具赛** | 在休闲、标准、高手三档中选择对手。撞开彩色道具箱，用磁铁追近前车，或把护盾留给来袭的导弹。两格道具可以换位。 |
-| **双圈计时赛** | 漂移集气，出弯小喷。跑完第一场后，勾选「挑战最佳录像」，下次就能和自己的幽灵车同场出发。每圈八个计时点显示分段差距。 |
-
-## 第一圈怎么开
-
-按 **Enter** 发车，用 **↑ / W** 给油。入弯时按住方向和 **Shift** 漂移，出弯回正，松开油门再按一次触发小喷。触屏设备可以用屏幕上的踏板和方向键驾驶。
+按 **Enter** 发车，用 **↑ / W** 给油。入弯时按方向和 **Shift** 漂移，松开 Shift，再松一下油门、重新给油触发小喷。道具赛中按 **空格** 使用第一格道具，**Tab** 交换两格。
 
 | 操作 | 按键 |
 | --- | --- |
-| 加速、刹车、转向 | ↑ ↓ ← → 或 W S A D |
+| 加速、刹车、转向 | 方向键或 WASD |
 | 漂移 | Shift |
 | 使用道具 / 计时赛氮气 | 空格 |
-| 交换道具栏 | Tab |
+| 交换道具 | Tab |
 | 切换视角 / 赛车复位 | C / R |
 
-冲线后可以保存一张 PNG 战绩海报。最佳成绩与幽灵录像保存在当前浏览器。
+触屏设备可用屏幕踏板和方向键。冲线后可保存 PNG 战绩海报。个人最佳成绩和幽灵录像保存在当前浏览器。
 
-## 离线运行与模型
+## 离线与模型
 
-用支持 WebGL 的浏览器打开下载的 HTML 即可开赛。游戏逻辑、Three.js 和赛车模型都已内嵌。克隆仓库后也可以直接打开根目录的 `index.html`。
+用支持 WebGL 的浏览器打开 [离线 HTML](https://github.com/yuehua-meng/town-highway/releases/download/v1.1.0/town-highway.html) 即可游玩。游戏、Three.js 和 Sprint07 模型均已内嵌。仓库另附 [Blender 源文件](模型/Sprint07.blend)、[GLB 模型](模型/Sprint07.glb) 和 [高清车尾实机图](模型/Sprint07-后视实机.jpg)。
 
-想看看 Sprint07 赛车是怎么做的？仓库附有 [Blender 源文件](模型/Sprint07.blend)、[glTF 二进制模型](模型/Sprint07.glb) 和 [赛车前视图](模型/Sprint07-前视实机.jpg)。
+喜欢这条赛道，可以在 [GitHub](https://github.com/yuehua-meng/town-highway) 或 [Gitee](https://gitee.com/kongbaiblank/town-highway) 给项目点个 Star，也欢迎带着圈速和操作手感来提建议。
