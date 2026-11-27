@@ -4,9 +4,19 @@
 
 **[▶ 在线试玩](https://yuehua-meng.github.io/town-highway/)**　·　[下载离线版 HTML](https://github.com/yuehua-meng/town-highway/releases/download/v1.0.0/town-highway.html)
 
-[![六车道具赛实机画面：六辆卡丁车冲过起跑线，前方是第一排道具箱](六车道具赛-起跑预览.jpg)](https://yuehua-meng.github.io/town-highway/)
-
 *An offline-ready 3D browser kart racer. Race five AI rivals or chase your personal-best ghost across the city in a two-lap time attack.*
+
+## 游戏截图
+
+**六车道具赛 · 起跑看台**  
+![六辆卡丁车冲过起跑线，前方是第一排彩色道具箱](六车道具赛-起跑预览.jpg)
+
+**双圈计时赛 · 高架飞跃**  
+![红色卡丁车在桥顶追逐蓝色幽灵车，左侧显示第三个计时点的差距](高架飞跃-幽灵车预览.jpg)
+
+| Sprint07 · 车头与驾驶员 | Sprint07 · 车尾视角 |
+| --- | --- |
+| ![Sprint07 赛车前视实机图](模型/Sprint07-前视实机.jpg) | ![Sprint07 赛车后视实机图](模型/Sprint07-后视实机.jpg) |
 
 ## 选一场比赛
 
@@ -14,8 +24,6 @@
 | --- | --- |
 | **六车道具赛** | 在休闲、标准、高手三档中选择对手。撞开彩色道具箱，用磁铁追近前车，或把护盾留给来袭的导弹。两格道具可以换位。 |
 | **双圈计时赛** | 漂移集气，出弯小喷。跑完第一场后，勾选「挑战最佳录像」，下次就能和自己的幽灵车同场出发。每圈八个计时点显示分段差距。 |
-
-![计时赛实机画面：赛车在高架桥顶追逐蓝色幽灵车，小地图下方显示分段用时差](高架飞跃-幽灵车预览.jpg)
 
 ## 第一圈怎么开
 
