@@ -35,6 +35,17 @@
 
 触屏设备可用屏幕踏板和方向键。冲线后可保存 PNG 战绩海报。个人最佳成绩和幽灵录像保存在当前浏览器。
 
+## 技术架构
+
+| 模块 | 实现 |
+| --- | --- |
+| 前端 | HTML、CSS 和原生 JavaScript 集成在 `index.html` 中，浏览器可直接打开，支持离线游玩。 |
+| 3D 渲染与建模 | Three.js 通过 WebGL 渲染画面，用闭合样条曲线生成赛道。Sprint07 赛车和车手使用 Blender 建模，以 GLB 格式内嵌。 |
+| 驾驶与竞赛 | 在浏览器内计算转向、漂移、小喷和碰撞。道具赛由 1 名玩家对阵 5 名 AI，可选休闲、标准或高手难度。 |
+| 操作与音效 | 键盘和触屏都能驾驶。Web Audio API 实时合成引擎、漂移和氮气音效。 |
+| 成绩与回放 | `localStorage` 在当前浏览器保存个人最佳成绩和幽灵回放，供下次计时赛挑战。 |
+| 部署与视频 | GitHub 和 Gitee 同步托管源码与完整的 1080p60 录像。GitHub Pages 提供试玩与在线播放，GitHub Releases 提供 4K60 原片下载。 |
+
 ## 离线与模型
 
 用支持 WebGL 的浏览器打开 [离线 HTML](https://github.com/yuehua-meng/town-highway/releases/download/v1.1.0/town-highway.html) 即可游玩。游戏、Three.js 和 Sprint07 模型均已内嵌。仓库另附 [Blender 源文件](模型/Sprint07.blend)、[GLB 模型](模型/Sprint07.glb) 和 [高清车尾实机图](模型/Sprint07-后视实机.jpg)。
